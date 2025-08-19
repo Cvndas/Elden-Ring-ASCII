@@ -1,0 +1,1 @@
+I wrote this right after my first period of Computer Science, having just learned how to program. I'm surprised it works as well as it does. It runs in the linux terminal, printing the screen line by line. It has an overworld mode, and a zelda-2-like combat system. 
